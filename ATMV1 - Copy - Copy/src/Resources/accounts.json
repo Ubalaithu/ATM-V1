@@ -1,0 +1,19 @@
+[
+  {
+    "username": "tech1",
+    "password": "pass2",
+    "role": "TECHNICIAN"
+  },
+  {
+    "username": "user1",
+    "password": "pass1",
+    "role": "USER",
+    "balance": 23.0
+  },
+  {
+    "username": "test",
+    "password": "test",
+    "role": "USER",
+    "balance": 100.0
+  }
+]
